@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-11-28T14:37:50.834605+00:00",
-    "total_features": 687,
+    "generated_at": "2026-11-28T23:01:17.933157+00:00",
+    "total_features": 689,
     "data_layer": "Gold Incident Layer"
   },
   "features": [
@@ -21300,6 +21300,68 @@
         "corridor_dist_km": 23.6,
         "within_5km": false,
         "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1897,
+          20.5975
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2760",
+        "source_message_id": 2760,
+        "source_url": "https://t.me/aainfodesk/2760",
+        "incident_date": "2026-11-28",
+        "category": "AIRSTRIKE",
+        "township": "Mrauk-U",
+        "mimu_pcode": "MMR012003",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ နိုဝင်ဘာလ (၂၈) ရက်နေ့တွင် မြောက်ဦးမြို့၊ အောင်တပ်အုပ်စု၊ မြို့သစ်ရပ်ကွက်အား ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဂျက်တိုက်လေယာဉ်ဖြင့် (၂) ကြိမ်တိုင်တိုင် လာရောက် အကြမ်းဖက် ဗုံးကြဲတိုက်ခိုက်ခဲ့",
+        "summary": "Reported Airstrike in Mrauk-U involving SAC Military Junta. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Kaladan Multi-Modal Transit Transport Project",
+        "corridor_dist_km": 58.91,
+        "within_5km": false,
+        "within_25km": false,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1897,
+          20.5975
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2721",
+        "source_message_id": 2721,
+        "source_url": "https://t.me/aainfodesk/2721",
+        "incident_date": "2026-11-28",
+        "category": "AIRSTRIKE",
+        "township": "Mrauk-U",
+        "mimu_pcode": "MMR012003",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ မြောက်ဦးမြို့၊ အပြစ်မဲ့ပြည်သူများနေထိုင်သည့် လူနေရပ်ကွက်များအား ယနေ့တစ်ရက်တည်းတွင် (၂) ကြိမ်တိုင်တိုင် အကြမ်းဖက် ဗုံးကြဲတိုက်ခိုက်ခဲ့ပြီး စစ်ရာဇဝတ်မှုများကို မရပ်မနား ဆ",
+        "summary": "Reported Airstrike in Mrauk-U involving SAC Military Junta (30 claimed wounded). Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 30,
+        "nearest_corridor": "Kaladan Multi-Modal Transit Transport Project",
+        "corridor_dist_km": 58.91,
+        "within_5km": false,
+        "within_25km": false,
         "is_actor_claim": true
       }
     }
