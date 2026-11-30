@@ -1,7 +1,7 @@
 {
-  "high_watermark": 2760,
+  "high_watermark": 2762,
   "low_watermark": 5,
-  "total_bronze_records": 689,
-  "last_sync_utc": "2026-11-28T23:01:17.440026+00:00",
+  "total_bronze_records": 690,
+  "last_sync_utc": "2026-11-30T17:33:16.144425+00:00",
   "historical_backfill_complete": true
 }
