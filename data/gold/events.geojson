@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-02T09:35:09.590857+00:00",
-    "total_features": 690,
+    "generated_at": "2026-12-03T13:57:50.951442+00:00",
+    "total_features": 691,
     "data_layer": "Gold Incident Layer"
   },
   "features": [
@@ -21393,6 +21393,37 @@
         "corridor_dist_km": 58.91,
         "within_5km": false,
         "within_25km": false,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.85,
+          21.3
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2772",
+        "source_message_id": 2772,
+        "source_url": "https://t.me/aainfodesk/2772",
+        "incident_date": "2026-12-02",
+        "category": "AIRSTRIKE",
+        "township": "Paletwa",
+        "mimu_pcode": "MMR004001",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဝီရဌာနေ နှင့် ပလက်ဝမြို့တို့အား လေကြောင်းမှ ထပ်မံ အကြမ်းဖက် ဗုံးကြဲတိုက်ခိုက် ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၂) ရက် အာရက္ခပြည်အနှံ့ မြို့ရွာများအား လှည့်ပတ် အကြမ်းဖက် ဗုံးကြဲပြ",
+        "summary": "Reported Airstrike in Paletwa involving SAC Military Junta, Myanmar Military Air Force. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta,Myanmar Military Air Force",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Paletwa Kaladan Inland Waterway Terminal",
+        "corridor_dist_km": 0.0,
+        "within_5km": true,
+        "within_25km": true,
         "is_actor_claim": true
       }
     }
