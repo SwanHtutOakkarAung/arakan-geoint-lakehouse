@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-11T22:31:58.153951+00:00",
-    "total_features": 697,
+    "generated_at": "2026-12-12T12:37:50.354850+00:00",
+    "total_features": 699,
     "data_layer": "Gold Incident Layer"
   },
   "features": [
@@ -21602,6 +21602,68 @@
         "location_accuracy": "township_centroid",
         "has_explicit_coords": true,
         "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၂) ရက်နေ့တွင် ပလက်ဝမြို့အနီးဝန်းကျင်ကို ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဂျက်တိုက်လေယာဉ် (၅) စီး၊  Y-12 (၁) စီးတို့ဖြင့် ဗုံးကြဲတိုက်ခိုက်စဉ်အတွင်း ထိခိုက်ဒဏ်ရာရရှိခဲ့သော အပြစ်မဲ",
+        "summary": "Reported Airstrike in Paletwa involving SAC Military Junta. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Paletwa Kaladan Inland Waterway Terminal",
+        "corridor_dist_km": 0.0,
+        "within_5km": true,
+        "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.85,
+          21.3
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2837",
+        "source_message_id": 2837,
+        "source_url": "https://t.me/aainfodesk/2837",
+        "incident_date": "2026-12-12",
+        "category": "AIRSTRIKE",
+        "township": "Paletwa",
+        "mimu_pcode": "MMR004001",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ပလက်ဝမြို့နယ်၊ သာယာကုန်းကျေးရွာအား ဂျက်တိုက်လေယာဉ် (၂) စီးဖြင့် အကြမ်းဖက် ဗုံးကြဲတိုက်ခိုက် ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၁၂) ရက် ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၁၁) ရက်နေ့၊ နံနက် (၉)",
+        "summary": "Reported Airstrike in Paletwa involving SAC Military Junta. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Paletwa Kaladan Inland Waterway Terminal",
+        "corridor_dist_km": 0.0,
+        "within_5km": true,
+        "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.85,
+          21.3
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2848",
+        "source_message_id": 2848,
+        "source_url": "https://t.me/aainfodesk/2848",
+        "incident_date": "2026-12-12",
+        "category": "AIRSTRIKE",
+        "township": "Paletwa",
+        "mimu_pcode": "MMR004001",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၁၁) ရက်နေ့တွင် ပလက်ဝမြို့နယ်၊ သာယာကုန်းကျေးရွာအား ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဂျက်တိုက်လေယာဉ် (၂) စီးဖြင့် လာရောက် အကြမ်းဖက် ဗုံးကြဲတိုက်ခိုက်ခဲ့သောကြောင့် သေဆုံး ဒဏ်ရာရရှိခ",
         "summary": "Reported Airstrike in Paletwa involving SAC Military Junta. Source: AA official communique.",
         "opposing_actors": "SAC Military Junta",
         "kia_reported": 0,
