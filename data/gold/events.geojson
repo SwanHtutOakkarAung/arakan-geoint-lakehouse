@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-21T13:40:17.047622+00:00",
-    "total_features": 699,
+    "generated_at": "2026-12-21T23:52:29.367656+00:00",
+    "total_features": 703,
     "data_layer": "Gold Incident Layer"
   },
   "features": [
@@ -21669,6 +21669,130 @@
         "kia_reported": 0,
         "wounded_reported": 0,
         "nearest_corridor": "Paletwa Kaladan Inland Waterway Terminal",
+        "corridor_dist_km": 0.0,
+        "within_5km": true,
+        "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.5583,
+          19.4267
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2853",
+        "source_message_id": 2853,
+        "source_url": "https://t.me/aainfodesk/2853",
+        "incident_date": "2026-12-21",
+        "category": "NAVAL_ENGAGEMENT",
+        "township": "Kyaukphyu",
+        "mimu_pcode": "MMR012011",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၁၅) မှ (၂၀) ရက်နေ့အထိ ပလက်ဝမြို့နယ်နှင့် အာရက္ခပြည်မှ မြို့နယ်အချို့အတွင်းရှိ ကျေးရွာ၊ တံတား၊ ဘုတ်ဆိပ်(စက်လှေဆိပ်) အပါအဝင် နေရာအနှံ့အပြားတို့အား ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ",
+        "summary": "Reported Naval Engagement in Kyaukphyu involving SAC Military Junta, Myanmar Military Navy (1 claimed KIA). Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta,Myanmar Military Navy,Myanmar Military Air Force",
+        "kia_reported": 1,
+        "wounded_reported": 0,
+        "nearest_corridor": "Kyaukphyu Deep Sea Port & SEZ",
+        "corridor_dist_km": 0.0,
+        "within_5km": true,
+        "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.86,
+          19.09
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2861",
+        "source_message_id": 2861,
+        "source_url": "https://t.me/aainfodesk/2861",
+        "incident_date": "2026-12-21",
+        "category": "AIRSTRIKE",
+        "township": "Ramree",
+        "mimu_pcode": "MMR012013",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၁၉) ရက်နေ့၊ ညနေ (၄) နာရီ အချိန်ခန့်တွင် ရမ်းဗြဲမြို့၊ အင်းတောင်ဘုတ်ဆိပ် (စက်လှေဆိပ်) နှင့် အင်းတောင်တံတားတို့ကို ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဂျိုင်ရိုကော်ပတာ (၂) စီးဖြင့် (၂",
+        "summary": "Reported Airstrike in Ramree involving SAC Military Junta. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "China-Myanmar Oil & Gas Pipelines (CMEC)",
+        "corridor_dist_km": 44.5,
+        "within_5km": false,
+        "within_25km": false,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.5583,
+          19.4267
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2870",
+        "source_message_id": 2870,
+        "source_url": "https://t.me/aainfodesk/2870",
+        "incident_date": "2026-12-21",
+        "category": "AIRSTRIKE",
+        "township": "Kyaukphyu",
+        "mimu_pcode": "MMR012011",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၁၈) ရက်နေ့တွင် ကျောက်ဖြူမြို့နယ်၊ လိပ်တင်ကျေးရွာကို ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဂျိုင်ရိုကော်ပတာဖြင့် (၂) ကြိမ် လာရောက် ဗုံးကြဲတိုက်ခိုက် ခဲ့သောကြောင့် ဒေသခံအပြစ်မဲ့ အရပ်သား",
+        "summary": "Reported Airstrike in Kyaukphyu involving SAC Military Junta. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Kyaukphyu Deep Sea Port & SEZ",
+        "corridor_dist_km": 0.0,
+        "within_5km": true,
+        "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.3667,
+          20.8167
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2877",
+        "source_message_id": 2877,
+        "source_url": "https://t.me/aainfodesk/2877",
+        "incident_date": "2026-12-21",
+        "category": "AIRSTRIKE",
+        "township": "Maungdaw",
+        "mimu_pcode": "MMR012010",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၁၅) ရက်နေ့တွင် မောင်တောမြို့နယ်၊ နံသာတောင်ကျေးရွာ စာသင်ကျောင်းအား ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဂျက်တိုက်လေယာဉ် (၁) စီးဖြင့် လာရောက်ဗုံးကြဲတိုက်ခိုက်ခဲ့သောကြောင့် စာသင်ကျောင်း",
+        "summary": "Reported Airstrike in Maungdaw involving SAC Military Junta. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Maungdaw Border Trade & Naf River Crossing",
         "corridor_dist_km": 0.0,
         "within_5km": true,
         "within_25km": true,
