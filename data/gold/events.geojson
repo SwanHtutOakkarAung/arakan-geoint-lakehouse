@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-28T14:56:26.806006+00:00",
-    "total_features": 703,
+    "generated_at": "2026-12-29T01:21:07.142636+00:00",
+    "total_features": 704,
     "data_layer": "Gold Incident Layer"
   },
   "features": [
@@ -21793,6 +21793,37 @@
         "kia_reported": 0,
         "wounded_reported": 0,
         "nearest_corridor": "Maungdaw Border Trade & Naf River Crossing",
+        "corridor_dist_km": 0.0,
+        "within_5km": true,
+        "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.8969,
+          20.1444
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2883",
+        "source_message_id": 2883,
+        "source_url": "https://t.me/aainfodesk/2883",
+        "incident_date": "2026-12-28",
+        "category": "ARMED_CLASH",
+        "township": "Rakhine Theater (General)",
+        "mimu_pcode": "THEATER",
+        "location_accuracy": "state_level",
+        "has_explicit_coords": true,
+        "headline": "တိုက်ပွဲသတင်းထုတ်ပြန်ချက် ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၂၈) ရက် အာရက္ခတပ်တော်၏ ဝိုင်းရံပိတ်ဆို့ခြင်းကိုခံထားရသော နတ်ရေကန်စခန်းသို့ ထိုးဖောက်ဝင်ရောက်ရန် ကြိုးစားလာသည့် ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်၏ စကခ (၁၀)",
+        "summary": "Reported Armed Clash in Rakhine State (General Theater) involving SAC Military Junta, IB 363. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta,IB 363,IB 366,IB 370",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Kaladan Multi-Modal Transit Transport Project",
         "corridor_dist_km": 0.0,
         "within_5km": true,
         "within_25km": true,
