@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-12-31T13:34:13.221332+00:00",
-    "total_features": 704,
+    "generated_at": "2026-12-31T22:54:01.789812+00:00",
+    "total_features": 706,
     "data_layer": "Gold Incident Layer"
   },
   "features": [
@@ -21827,6 +21827,68 @@
         "corridor_dist_km": 0.0,
         "within_5km": true,
         "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.59,
+          19.41
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2889",
+        "source_message_id": 2889,
+        "source_url": "https://t.me/aainfodesk/2889",
+        "incident_date": "2026-12-31",
+        "category": "NAVAL_ENGAGEMENT",
+        "township": "Kyaukphyu",
+        "mimu_pcode": "MMR012011",
+        "location_accuracy": "village_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၂၃) မှ (၃၁) ရက်နေ့အထိ အာရက္ခပြည်အတွင်း ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်၏ ရေကြောင်း၊ လေကြောင်းတို့မှ အကြမ်းဖက် ဗုံးကြဲတိုက်ခိုက်မှုများ ၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၃၁) ရက် ၂၀၂၆ ခုနှစ်၊ ဒ",
+        "summary": "Reported Naval Engagement in မင်းပြင် (Kyaukphyu) involving SAC Military Junta, Myanmar Military Navy (33 claimed KIA). Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta,Myanmar Military Navy,Myanmar Military Air Force",
+        "kia_reported": 33,
+        "wounded_reported": 0,
+        "nearest_corridor": "Kyaukphyu Deep Sea Port & SEZ",
+        "corridor_dist_km": 3.81,
+        "within_5km": true,
+        "within_25km": true,
+        "is_actor_claim": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1897,
+          20.5975
+        ]
+      },
+      "properties": {
+        "event_id": "AA-2901",
+        "source_message_id": 2901,
+        "source_url": "https://t.me/aainfodesk/2901",
+        "incident_date": "2026-12-31",
+        "category": "AIRSTRIKE",
+        "township": "Mrauk-U",
+        "mimu_pcode": "MMR012003",
+        "location_accuracy": "township_centroid",
+        "has_explicit_coords": true,
+        "headline": "၂၀၂၆ ခုနှစ်၊ ဒီဇင်ဘာလ (၂၃) ရက်နေ့တွင် မြောက်ဦးမြို့၊ အောင်တပ်အုပ်စု၊ မြို့သစ်ရပ်ကွက်ရှိ Mrauk U Princess Resort နှင့် အနီးဝန်းကျင်အား ဖက်ဆစ် အကြမ်းဖက် စစ်ကော်မရှင်မှ ဂျက်တိုက်လေယာဉ် (၅) စီးဖြင့် ဗုံးက",
+        "summary": "Reported Airstrike in Mrauk-U involving SAC Military Junta. Source: AA official communique.",
+        "opposing_actors": "SAC Military Junta",
+        "kia_reported": 0,
+        "wounded_reported": 0,
+        "nearest_corridor": "Kaladan Multi-Modal Transit Transport Project",
+        "corridor_dist_km": 58.91,
+        "within_5km": false,
+        "within_25km": false,
         "is_actor_claim": true
       }
     }
